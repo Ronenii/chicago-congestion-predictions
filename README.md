@@ -2,7 +2,7 @@
 
 **Created by Ronen Gelmanovich and Shaked Ram**
 
-### ▶ Live app: **https://REPLACE-WITH-STREAMLIT-URL.streamlit.app**
+### ▶ Live app: **[https://chicago-congestion-predictions.streamlit.app](https://chicago-congestion-predictions.streamlit.app/)**
 
 > Replace the link above with the public URL you get after deploying `webapp/app.py` to [Streamlit Community Cloud](https://share.streamlit.io). See [Deploy the app](#deploy-the-app).
 
