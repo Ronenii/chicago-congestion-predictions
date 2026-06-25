@@ -192,6 +192,6 @@ st_folium(m, use_container_width=True, height=680, returned_objects=[])
 with st.expander("Static overview map"):
     png = ASSETS / "congestion_static.png"
     if png.exists():
-        st.image(str(png), use_column_width=True)
+        st.image(str(png), use_container_width=True)
     else:
         st.info("Static map not exported yet — run `python src/export.py`.")
